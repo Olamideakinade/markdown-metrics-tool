@@ -1,0 +1,13 @@
+# Flutter/Dart specific
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.hprof
+*.pyc

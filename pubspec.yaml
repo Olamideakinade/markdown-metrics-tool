@@ -1,0 +1,21 @@
+name: markdown_metrics_tool
+description: A pragmatic Flutter utility for extracting structural metrics and statistics from Markdown files.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  markdown: ^7.2.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
